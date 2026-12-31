@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" width="480" height="360" role="img" aria-label="Footwear illustration">
+  <rect width="480" height="360" rx="30" fill="#EEF2F9"/>
+  
+    <circle cx="418" cy="58" r="54" fill="#FFFFFF" opacity="0.55"/>
+    <circle cx="58" cy="316" r="68" fill="#324C72" opacity="0.22"/>
+    <circle cx="392" cy="286" r="20" fill="#324C72" opacity="0.30"/>
+    <path d="M52 78 q18 -28 36 0 q-18 22 -36 0z" fill="#324C72" opacity="0.45"/>
+    <path d="M396 148 l5 13 13 5 -13 5 -5 13 -5 -13 -13 -5 13 -5z" fill="#324C72" opacity="0.65"/>
+    <circle cx="286" cy="316" r="5" fill="#324C72" opacity="0.55"/>
+    <circle cx="308" cy="330" r="3.5" fill="#324C72" opacity="0.45"/>
+    <circle cx="84" cy="186" r="4" fill="#324C72" opacity="0.5"/>
+    
+  
+    <g transform="translate(0, 2)">
+      <ellipse cx="238" cy="286" rx="116" ry="10" fill="#324C72" opacity="0.12"/>
+      <path d="M124 246 Q130 234 152 235 L316 239 Q338 242 338 258 Q336 270 318 272 L140 272 Q120 268 124 246 Z"
+            fill="#AFBFDA" stroke="#324C72" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M126 260 Q232 278 336 260" fill="none" stroke="#FFFFFF" stroke-width="5" opacity="0.65"/>
+      
+        <path d="M132 246 Q190 214 250 224 Q285 230 304 252" fill="none" stroke="#4F6B94" stroke-width="15" stroke-linecap="round"/>
+        <path d="M188 224 Q222 190 268 204" fill="none" stroke="#AFBFDA" stroke-width="11" stroke-linecap="round"/>
+        <circle cx="252" cy="216" r="8" fill="#324C72"/>
+        <path d="M124 266 Q236 290 330 266" fill="none" stroke="#324C72" stroke-width="4" opacity="0.25"/>
+      <path d="M312 242 Q336 238 350 250" fill="none" stroke="#324C72" stroke-width="4" stroke-linecap="round"/>
+      <path d="M140 262 l16 0 M188 268 l22 0 M252 270 l22 0" stroke="#324C72" stroke-width="3" opacity="0.35" stroke-linecap="round"/>
+    </g>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <rect x="26" y="24" width="100" height="28" rx="14" fill="#FFFFFF" opacity="0.82"/>
+    <text x="40" y="42" font-size="11" font-weight="700" fill="#324C72" letter-spacing="1.4">FOOTWEAR</text>
+    <text x="454" y="42" text-anchor="end" font-size="11" font-weight="700" fill="#324C72" opacity="0.75" letter-spacing="1">7-8Y</text>
+    <text x="26" y="338" font-size="10" font-weight="600" fill="#324C72" opacity="0.62" letter-spacing="1.6">GROWAGAIN AI · GA 0065</text>
+  </g>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" width="480" height="360" role="img" aria-label="Bottoms illustration">
+  <rect width="480" height="360" rx="30" fill="#EEF6EF"/>
+  
+    <circle cx="418" cy="58" r="54" fill="#FFFFFF" opacity="0.55"/>
+    <circle cx="58" cy="316" r="68" fill="#4F8760" opacity="0.22"/>
+    <circle cx="392" cy="286" r="20" fill="#4F8760" opacity="0.30"/>
+    <path d="M52 78 q18 -28 36 0 q-18 22 -36 0z" fill="#4F8760" opacity="0.45"/>
+    <path d="M396 148 l5 13 13 5 -13 5 -5 13 -5 -13 -13 -5 13 -5z" fill="#4F8760" opacity="0.65"/>
+    <circle cx="289" cy="316" r="5" fill="#4F8760" opacity="0.55"/>
+    <circle cx="311" cy="330" r="3.5" fill="#4F8760" opacity="0.45"/>
+    <circle cx="84" cy="186" r="4" fill="#4F8760" opacity="0.5"/>
+    
+  
+    <g transform="translate(0, 2)">
+      <ellipse cx="240" cy="296" rx="98" ry="10" fill="#4F8760" opacity="0.12"/>
+      <path d="M176 104 L304 104 L318 284 L260 284 L246 182 L232 284 L162 284 Z"
+            fill="#86B48F" stroke="#4F8760" stroke-width="4" stroke-linejoin="round"/>
+      <rect x="176" y="98" width="128" height="24" rx="6" fill="#C3DEC8" stroke="#4F8760" stroke-width="4"/>
+      <line x1="204" y1="100" x2="204" y2="121" stroke="#4F8760" stroke-width="3" opacity="0.6"/>
+      <line x1="276" y1="100" x2="276" y2="121" stroke="#4F8760" stroke-width="3" opacity="0.6"/>
+      <line x1="240" y1="122" x2="240" y2="132" stroke="#4F8760" stroke-width="3"/>
+      
+      <path d="M176 118 Q192 136 178 146" fill="none" stroke="#4F8760" stroke-width="3" opacity="0.55"/>
+      <path d="M304 118 Q288 136 302 146" fill="none" stroke="#4F8760" stroke-width="3" opacity="0.55"/>
+      <path d="M240 122 L240 182 Q250 176 248 160" fill="none" stroke="#4F8760" stroke-width="3" opacity="0.55"/>
+      <path d="M186 280 Q200 276 214 280 M266 280 Q280 276 294 280" fill="none" stroke="#C3DEC8" stroke-width="4" opacity="0.75"/>
+        <circle cx="240" cy="114" r="7" fill="#C3DEC8" stroke="#4F8760" stroke-width="2"/>
+        <path d="M186 196 L216 192 M264 192 L294 196" stroke="#C3DEC8" stroke-width="4" opacity="0.65" stroke-linecap="round"/>
+      <path d="M232 182 L246 182" stroke="#4F8760" stroke-width="4"/>
+    </g>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <rect x="26" y="24" width="96" height="28" rx="14" fill="#FFFFFF" opacity="0.82"/>
+    <text x="40" y="42" font-size="11" font-weight="700" fill="#4F8760" letter-spacing="1.4">BOTTOMS</text>
+    <text x="454" y="42" text-anchor="end" font-size="11" font-weight="700" fill="#4F8760" opacity="0.75" letter-spacing="1">5-6Y</text>
+    <text x="26" y="338" font-size="10" font-weight="600" fill="#4F8760" opacity="0.62" letter-spacing="1.6">GROWAGAIN AI · GA 0135</text>
+  </g>
+</svg>

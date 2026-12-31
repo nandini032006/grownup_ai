@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" width="480" height="360" role="img" aria-label="Shirt illustration">
+  <rect width="480" height="360" rx="30" fill="#FBF1EA"/>
+  
+    <circle cx="418" cy="58" r="54" fill="#FFFFFF" opacity="0.55"/>
+    <circle cx="58" cy="316" r="68" fill="#AD6642" opacity="0.22"/>
+    <circle cx="392" cy="286" r="20" fill="#AD6642" opacity="0.30"/>
+    <path d="M52 78 q18 -28 36 0 q-18 22 -36 0z" fill="#AD6642" opacity="0.45"/>
+    <path d="M396 148 l5 13 13 5 -13 5 -5 13 -5 -13 -13 -5 13 -5z" fill="#AD6642" opacity="0.65"/>
+    <circle cx="278" cy="316" r="5" fill="#AD6642" opacity="0.55"/>
+    <circle cx="300" cy="330" r="3.5" fill="#AD6642" opacity="0.45"/>
+    <circle cx="84" cy="186" r="4" fill="#AD6642" opacity="0.5"/>
+    
+  
+    <g transform="translate(0, 4)">
+      <ellipse cx="240" cy="296" rx="108" ry="10" fill="#AD6642" opacity="0.12"/>
+      <path d="M170 108 L212 92 Q240 116 268 92 L310 108 L352 156 L316 186 L296 166 L296 276 Q240 290 184 276 L184 166 L164 186 L128 156 Z"
+            fill="#D78D65" stroke="#AD6642" stroke-width="4" stroke-linejoin="round"/>
+      
+      <path d="M212 92 L236 132 L240 120 Z" fill="#F0C5AC" stroke="#AD6642" stroke-width="3" stroke-linejoin="round"/>
+      <path d="M268 92 L244 132 L240 120 Z" fill="#F0C5AC" stroke="#AD6642" stroke-width="3" stroke-linejoin="round"/>
+      <line x1="240" y1="120" x2="240" y2="282" stroke="#F0C5AC" stroke-width="7"/>
+      <line x1="240" y1="120" x2="240" y2="282" stroke="#AD6642" stroke-width="2" opacity="0.45"/>
+      <g fill="#AD6642">
+        <circle cx="240" cy="148" r="3.5"/><circle cx="240" cy="172" r="3.5"/>
+        <circle cx="240" cy="196" r="3.5"/><circle cx="240" cy="220" r="3.5"/>
+        <circle cx="240" cy="244" r="3.5"/>
+      </g>
+      <rect x="262" y="146" width="28" height="32" rx="5" fill="#F0C5AC" opacity="0.85"/>
+      <path d="M262 158 L290 158" stroke="#AD6642" stroke-width="2" opacity="0.35"/>
+    </g>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <rect x="26" y="24" width="96" height="28" rx="14" fill="#FFFFFF" opacity="0.82"/>
+    <text x="40" y="42" font-size="11" font-weight="700" fill="#AD6642" letter-spacing="1.4">SHIRT</text>
+    <text x="454" y="42" text-anchor="end" font-size="11" font-weight="700" fill="#AD6642" opacity="0.75" letter-spacing="1">3-4Y</text>
+    <text x="26" y="338" font-size="10" font-weight="600" fill="#AD6642" opacity="0.62" letter-spacing="1.6">GROWAGAIN AI · GA 0137</text>
+  </g>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" width="480" height="360" role="img" aria-label="Dress illustration">
+  <rect width="480" height="360" rx="30" fill="#FEF1ED"/>
+  
+    <circle cx="418" cy="58" r="54" fill="#FFFFFF" opacity="0.55"/>
+    <circle cx="58" cy="316" r="68" fill="#CE6854" opacity="0.22"/>
+    <circle cx="392" cy="286" r="20" fill="#CE6854" opacity="0.30"/>
+    <path d="M52 78 q18 -28 36 0 q-18 22 -36 0z" fill="#CE6854" opacity="0.45"/>
+    <path d="M396 148 l5 13 13 5 -13 5 -5 13 -5 -13 -13 -5 13 -5z" fill="#CE6854" opacity="0.65"/>
+    <circle cx="288" cy="316" r="5" fill="#CE6854" opacity="0.55"/>
+    <circle cx="310" cy="330" r="3.5" fill="#CE6854" opacity="0.45"/>
+    <circle cx="84" cy="186" r="4" fill="#CE6854" opacity="0.5"/>
+    
+  
+    <g transform="translate(0, 2)">
+      <ellipse cx="240" cy="298" rx="118" ry="10" fill="#CE6854" opacity="0.12"/>
+      <path d="M190 100 L222 90 Q240 106 258 90 L290 100 L296 168 L344 268 Q288 298 240 298 Q192 298 136 268 L184 168 Z"
+            fill="#F1947F" stroke="#CE6854" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M222 90 Q240 122 258 90" fill="none" stroke="#CE6854" stroke-width="4"/>
+      <path d="M216 104 Q204 140 190 168" fill="none" stroke="#F9C5B9" stroke-width="6" stroke-linecap="round"/>
+      <path d="M264 104 Q276 140 290 168" fill="none" stroke="#F9C5B9" stroke-width="6" stroke-linecap="round"/>
+      <circle cx="200" cy="230" r="6" fill="#F9C5B9" opacity="0.75"/><circle cx="240" cy="246" r="4" fill="#F9C5B9" opacity="0.75"/><circle cx="280" cy="228" r="6" fill="#F9C5B9" opacity="0.75"/><circle cx="220" cy="268" r="4" fill="#F9C5B9" opacity="0.75"/><circle cx="262" cy="274" r="5" fill="#F9C5B9" opacity="0.75"/><circle cx="302" cy="260" r="3" fill="#F9C5B9" opacity="0.75"/><circle cx="178" cy="258" r="4" fill="#F9C5B9" opacity="0.75"/>
+      
+      <path d="M140 270 Q160 288 180 270 Q200 288 220 270 Q240 288 260 270 Q280 288 300 270 Q320 288 340 270"
+            fill="none" stroke="#F9C5B9" stroke-width="7" stroke-linecap="round"/>
+      <path d="M186 164 Q240 184 294 164" fill="none" stroke="#F9C5B9" stroke-width="8"/>
+        <path d="M240 174 l-16 -14 q16 2 16 14 q0 -12 16 -14 z" fill="#F9C5B9" stroke="#CE6854" stroke-width="2"/>
+        <circle cx="240" cy="176" r="6" fill="#F9C5B9" stroke="#CE6854" stroke-width="2"/>
+    </g>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <rect x="26" y="24" width="96" height="28" rx="14" fill="#FFFFFF" opacity="0.82"/>
+    <text x="40" y="42" font-size="11" font-weight="700" fill="#CE6854" letter-spacing="1.4">DRESS</text>
+    <text x="454" y="42" text-anchor="end" font-size="11" font-weight="700" fill="#CE6854" opacity="0.75" letter-spacing="1">6-7Y</text>
+    <text x="26" y="338" font-size="10" font-weight="600" fill="#CE6854" opacity="0.62" letter-spacing="1.6">GROWAGAIN AI · GA 0071</text>
+  </g>
+</svg>

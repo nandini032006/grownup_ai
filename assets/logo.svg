@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 72" width="320" height="72" role="img" aria-label="GrowAgain AI logo">
+  <defs>
+    <linearGradient id="gaLogoBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2F7D5B"/>
+      <stop offset="1" stop-color="#17422F"/>
+    </linearGradient>
+    <linearGradient id="gaLogoLeaf" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#F2C14E"/>
+      <stop offset="1" stop-color="#D7E8A8"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="8" width="56" height="56" rx="18" fill="url(#gaLogoBg)"/>
+  <circle cx="46" cy="18" r="5" fill="#F2C14E"/>
+  <path d="M19 33 L27 28 Q32 33 37 28 L45 33 L50 41 L43 45 L41 41 L41 53 Q32 56 23 53 L23 41 L21 45 L14 41 Z" fill="#FBF6E9"/>
+  <path d="M32 31 C32 24 36 19 43 17 C43 24 39 29 32 31 Z" fill="url(#gaLogoLeaf)"/>
+  <path d="M32 31 C29 26 25 24 21 24 C22 29 26 32 32 31 Z" fill="#9CC7A8"/>
+  <text x="72" y="43" font-family="Georgia, 'Times New Roman', serif" font-size="29" font-weight="700" fill="#173D2C" letter-spacing="-0.6">GrowAgain</text>
+  <rect x="247" y="19" width="50" height="27" rx="13.5" fill="#F2C14E"/>
+  <text x="272" y="38" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="800" fill="#173D2C" letter-spacing="1.2">AI</text>
+</svg>

@@ -1,0 +1,39 @@
+{
+  "id": "/",
+  "name": "GrowAgain AI — Small Clothes. Big Impact.",
+  "short_name": "GrowAgain",
+  "description": "Circular children's retail copilot: AI fit recommendations, growth forecasts and a Growth Credits exchange for growing families.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#FAF7EF",
+  "theme_color": "#143D2B",
+  "categories": ["shopping", "lifestyle"],
+  "icons": [
+    {
+      "src": "/app/static/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/app/static/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/app/static/icons/icon-maskable-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/app/static/icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

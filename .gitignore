@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Local runtime data (the demo database is recreated automatically by `modules.seed`)
+data/*.db
+data/*.db-*
+uploads/products/*
+!uploads/products/.gitkeep
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

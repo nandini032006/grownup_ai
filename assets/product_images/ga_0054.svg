@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" width="480" height="360" role="img" aria-label="Ethnic Wear illustration">
+  <rect width="480" height="360" rx="30" fill="#EBF7F5"/>
+  
+    <circle cx="418" cy="58" r="54" fill="#FFFFFF" opacity="0.55"/>
+    <circle cx="58" cy="316" r="68" fill="#2E7E77" opacity="0.22"/>
+    <circle cx="392" cy="286" r="20" fill="#2E7E77" opacity="0.30"/>
+    <path d="M52 78 q18 -28 36 0 q-18 22 -36 0z" fill="#2E7E77" opacity="0.45"/>
+    <path d="M396 148 l5 13 13 5 -13 5 -5 13 -5 -13 -13 -5 13 -5z" fill="#2E7E77" opacity="0.65"/>
+    <circle cx="290" cy="316" r="5" fill="#2E7E77" opacity="0.55"/>
+    <circle cx="312" cy="330" r="3.5" fill="#2E7E77" opacity="0.45"/>
+    <circle cx="84" cy="186" r="4" fill="#2E7E77" opacity="0.5"/>
+    
+  
+        <g transform="translate(0, 2)">
+          <ellipse cx="240" cy="298" rx="118" ry="10" fill="#2E7E77" opacity="0.12"/>
+          <path d="M146 276 Q140 212 194 174 L286 174 Q340 212 334 276 Q240 302 146 276 Z"
+                fill="#52AAA2" stroke="#2E7E77" stroke-width="4" stroke-linejoin="round"/>
+          <path d="M194 174 L286 174" stroke="#A9DBD6" stroke-width="9" stroke-linecap="round"/>
+          <path d="M184 232 l6 10 l-6 10 l-6 -10z" fill="#A9DBD6" opacity="0.65"/><path d="M212 254 l6 10 l-6 10 l-6 -10z" fill="#A9DBD6" opacity="0.65"/><path d="M240 232 l6 10 l-6 10 l-6 -10z" fill="#A9DBD6" opacity="0.65"/><path d="M268 254 l6 10 l-6 10 l-6 -10z" fill="#A9DBD6" opacity="0.65"/><path d="M296 232 l6 10 l-6 10 l-6 -10z" fill="#A9DBD6" opacity="0.65"/><path d="M198 276 l6 10 l-6 10 l-6 -10z" fill="#A9DBD6" opacity="0.65"/><path d="M240 276 l6 10 l-6 10 l-6 -10z" fill="#A9DBD6" opacity="0.65"/><path d="M282 276 l6 10 l-6 10 l-6 -10z" fill="#A9DBD6" opacity="0.65"/>
+          <path d="M190 102 L220 92 Q240 108 260 92 L290 102 L294 166 L186 166 Z"
+                fill="#A9DBD6" stroke="#2E7E77" stroke-width="4" stroke-linejoin="round"/>
+          <path d="M220 92 Q240 122 260 92" fill="none" stroke="#2E7E77" stroke-width="4"/>
+          <path d="M240 112 L240 164" stroke="#2E7E77" stroke-width="2" opacity="0.4"/>
+          <circle cx="240" cy="178" r="8" fill="#52AAA2" stroke="#2E7E77" stroke-width="3"/>
+          <path d="M182 106 Q138 60 122 108 Q142 150 182 106 Z" fill="#A9DBD6" opacity="0.85" stroke="#2E7E77" stroke-width="3"/>
+          <path d="M150 96 Q160 118 172 128" fill="none" stroke="#2E7E77" stroke-width="2" opacity="0.4"/>
+        </g>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <rect x="26" y="24" width="130" height="28" rx="14" fill="#FFFFFF" opacity="0.82"/>
+    <text x="40" y="42" font-size="11" font-weight="700" fill="#2E7E77" letter-spacing="1.4">ETHNIC WEAR</text>
+    <text x="454" y="42" text-anchor="end" font-size="11" font-weight="700" fill="#2E7E77" opacity="0.75" letter-spacing="1">7-8Y</text>
+    <text x="26" y="338" font-size="10" font-weight="600" fill="#2E7E77" opacity="0.62" letter-spacing="1.6">GROWAGAIN AI · GA 0054</text>
+  </g>
+</svg>
